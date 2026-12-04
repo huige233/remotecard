@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>remotecard</title>
+  <link rel="stylesheet" href="card.css">
+  <script src="_magpie/bridge.js"></script>
+  <script defer src="card.js"></script>
+  <script defer src="snapshot.js"></script>
+</head>
+<body>
+  <article class="subscription-card" aria-label="remotecard">
+    <header class="subscription-head">
+      <img class="mark magpie" src="icons/magpie.svg" alt="">
+      <b id="source">luo-remote</b>
+      <button id="show-names" type="button" aria-controls="sections" aria-pressed="false">显示账号</button>
+      <button id="fold" type="button" aria-controls="sections" aria-expanded="true" title="收起远端卡片"><i class="chevron"></i></button>
+    </header>
+    <div id="sections"></div>
+    <p id="status" role="status">正在读取远端额度…</p>
+  </article>
+</body>
+</html>

@@ -1,0 +1,5 @@
+/.state/
+/panel/identities.js
+/panel/snapshot.js
+*.tmp
+node_modules/

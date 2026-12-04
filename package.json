@@ -1,0 +1,14 @@
+{
+  "name": "remotecard",
+  "version": "3.2.0",
+  "private": true,
+  "type": "module",
+  "main": "./host.mjs",
+  "description": "在 Magpie 用量概览中将 luo-remote 的账号额度显示在一张卡片内",
+  "magpie": {
+    "name": "remotecard",
+    "panels": [
+      { "slot": "usage", "title": "remotecard", "file": "panel/index.html" }
+    ]
+  }
+}
